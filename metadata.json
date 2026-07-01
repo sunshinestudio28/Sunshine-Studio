@@ -1,0 +1,6 @@
+{
+  "name": "Sunshine Studio",
+  "description": "Premium Awwwards-level interactive portfolio for Sunshine Studio, featuring an advanced Liquid Glass UI System. Built with backdrop blurs, soft glowing borders, animated light rays, 3D tilt, and dynamic GSAP liquid warp distortion filters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
